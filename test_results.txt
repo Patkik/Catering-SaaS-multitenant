@@ -1,0 +1,76 @@
+
+  .Γ¿»Γ¿»Γ¿»Γ¿»
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\Auth\AuthenticationTest >ΓÇª  InvalidArgumentException   
+  Unable to locate a class or view for component [tenant-layout].
+
+  at vendor\laravel\framework\src\Illuminate\View\Compilers\ComponentTagCompiler.php:315
+    311Γûò         if (Str::startsWith($component, 'mail::')) {
+    312Γûò             return $component;
+    313Γûò         }
+    314Γûò 
+  Γ₧£ 315Γûò         throw new InvalidArgumentException(
+    316Γûò             "Unable to locate a class or view for component [{$component}]."
+    317Γûò         );
+    318Γûò     }
+    319Γûò
+
+  1   vendor\laravel\framework\src\Illuminate\View\Compilers\ComponentTagCompiler.php:315
+  2   vendor\laravel\framework\src\Illuminate\View\Compilers\ComponentTagCompiler.php:235
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\Auth\AuthenticationTest >ΓÇª  InvalidArgumentException   
+  Unable to locate a class or view for component [tenant-layout].
+
+  at vendor\laravel\framework\src\Illuminate\View\Compilers\ComponentTagCompiler.php:315
+    311Γûò         if (Str::startsWith($component, 'mail::')) {
+    312Γûò             return $component;
+    313Γûò         }
+    314Γûò 
+  Γ₧£ 315Γûò         throw new InvalidArgumentException(
+    316Γûò             "Unable to locate a class or view for component [{$component}]."
+    317Γûò         );
+    318Γûò     }
+    319Γûò
+
+  1   vendor\laravel\framework\src\Illuminate\View\Compilers\ComponentTagCompiler.php:315
+  2   vendor\laravel\framework\src\Illuminate\View\Compilers\ComponentTagCompiler.php:235
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\Auth\AuthenticationTest >ΓÇª  InvalidArgumentException   
+  Unable to locate a class or view for component [tenant-layout].
+
+  at vendor\laravel\framework\src\Illuminate\View\Compilers\ComponentTagCompiler.php:315
+    311Γûò         if (Str::startsWith($component, 'mail::')) {
+    312Γûò             return $component;
+    313Γûò         }
+    314Γûò 
+  Γ₧£ 315Γûò         throw new InvalidArgumentException(
+    316Γûò             "Unable to locate a class or view for component [{$component}]."
+    317Γûò         );
+    318Γûò     }
+    319Γûò
+
+  1   vendor\laravel\framework\src\Illuminate\View\Compilers\ComponentTagCompiler.php:315
+  2   vendor\laravel\framework\src\Illuminate\View\Compilers\ComponentTagCompiler.php:235
+
+  ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ  
+   FAILED  Tests\Feature\Auth\AuthenticationTest > navigation menu can be reΓÇª   
+  Expected response status code [200] but received 403.
+Failed asserting that 403 is identical to 200.
+
+  at tests\Feature\Auth\AuthenticationTest.php:66
+     62Γûò 
+     63Γûò         $response = $this->get('/dashboard');
+     64Γûò 
+     65Γûò         $response
+  Γ₧£  66Γûò             ->assertOk()
+     67Γûò             ->assertSeeVolt('layout.navigation');
+     68Γûò     }
+     69Γûò 
+     70Γûò     public function test_users_can_logout(): void
+
+
+  Tests:    4 failed, 1 passed, [2m59 pending[22m (3 assertions)
+  Duration: 15.12s
+

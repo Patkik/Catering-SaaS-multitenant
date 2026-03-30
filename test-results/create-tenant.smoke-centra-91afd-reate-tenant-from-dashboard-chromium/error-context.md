@@ -1,0 +1,58 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link [ref=e8] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/dashboard
+          - img [ref=e9]
+        - link "Dashboard" [ref=e12] [cursor=pointer]:
+          - /url: http://127.0.0.1:8000/dashboard
+      - button "Central Admin" [ref=e16]:
+        - generic [ref=e17]: Central Admin
+        - img [ref=e19]
+  - banner [ref=e21]:
+    - heading "Dashboard" [level=2] [ref=e23]
+  - main [ref=e24]:
+    - generic [ref=e27]:
+      - generic [ref=e29]: You're logged in as Central Administrator!
+      - generic [ref=e32]:
+        - generic [ref=e33]:
+          - heading "Tenant Management" [level=1] [ref=e34]
+          - paragraph [ref=e35]: Create and manage multi-tenant instances
+        - generic [ref=e36]:
+          - heading "Create New Tenant" [level=2] [ref=e37]
+          - generic [ref=e38]:
+            - generic [ref=e39]:
+              - generic [ref=e40]: Tenant ID *
+              - textbox "Tenant ID *" [ref=e41]:
+                - /placeholder: e.g. acmecorp
+            - generic [ref=e42]:
+              - generic [ref=e43]: Domain *
+              - textbox "Domain *" [ref=e44]:
+                - /placeholder: e.g. acmecorp.localhost
+            - button "Create Tenant" [ref=e46]
+        - generic [ref=e47]:
+          - heading "Existing Tenants" [level=2] [ref=e49]
+          - generic [ref=e50]:
+            - generic [ref=e51]:
+              - generic [ref=e52]:
+                - heading "brand-new-tenant-69c9d5e207dce" [level=3] [ref=e53]
+                - paragraph [ref=e54]: brand-new-tenant-69c9d5e207dce.localhost
+              - generic [ref=e56]: Pending
+            - generic [ref=e57]:
+              - generic [ref=e58]:
+                - paragraph [ref=e59]: Database
+                - paragraph [ref=e60]: "-"
+              - generic [ref=e61]:
+                - paragraph [ref=e62]: Created
+                - paragraph [ref=e63]: Mar 30, 2026
+              - generic [ref=e64]:
+                - paragraph [ref=e65]: Provisioned
+                - paragraph [ref=e66]: "-"
+              - generic [ref=e67]:
+                - paragraph [ref=e68]: Plan
+                - paragraph [ref=e69]: basic
+```
